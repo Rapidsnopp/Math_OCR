@@ -1,0 +1,13 @@
+pymupdf>=1.26
+pymupdf-layout
+google-genai>=1.0
+python-docx>=1.1
+math2docx>=3.1
+latex2mathml>=3.79
+Pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.8
+gradio>=5.0
+python-dotenv>=1.0
+pydantic>=2.0
+reportlab>=4.0

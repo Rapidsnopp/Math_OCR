@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.gradio/
+output/
+samples/*.pdf
+.pytest_cache/
+*.docx
